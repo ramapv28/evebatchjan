@@ -1,5 +1,6 @@
 class test{
     public static void main(String[] args){
         System.out.println("Welcome to automation java selenium class");
+        System.out.println("Test ng and cucumber are frameworks");
     }
 }
